@@ -1,0 +1,32 @@
+{
+    "solde": 16000,
+    "dernier_transfert": 0,
+    "dernier_numero": "",
+    "historique_transferts": [
+        {
+            "id": 1,
+            "numero": "776554323",
+            "montant": 2000,
+            "date": "14/01/2026 10:04:33"
+        },
+        {
+            "id": 2,
+            "numero": "776554327",
+            "montant": 3000,
+            "date": "14/01/2026 10:05:08"
+        },
+        {
+            "id": 3,
+            "numero": "777777777",
+            "montant": 2000,
+            "date": "14/01/2026 13:39:55"
+        },
+        {
+            "id": 4,
+            "numero": "775436547",
+            "montant": 3000,
+            "date": "15/01/2026 09:10:51",
+            "statut": "annul\u00e9"
+        }
+    ]
+}
